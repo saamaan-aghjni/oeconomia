@@ -1,0 +1,5 @@
+[package]
+name = "oeconomia_core"
+version.workspace = true
+edition="2024"
+[dependencies]
